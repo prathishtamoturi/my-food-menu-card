@@ -1,0 +1,57 @@
+body{
+    background-color: beige;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+div{
+    background-color: rgb(250, 214, 220);
+    width: 30%;
+    padding: 30px;
+    margin: auto;
+}
+
+h1{
+    text-align:left;
+}
+
+h1 + p{
+    background-color: white;
+    padding: 10px;
+}
+    ul {
+    padding: 0;      
+    margin: 0;
+}
+
+h1 + p::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+    color: pink;
+}
+
+ul > li{
+    list-style: none;
+    background-color: white;
+    padding: 10px;
+    margin: 10px 0;
+    text-align:left;
+}
+
+li:hover{
+    background-color: hotpink;
+    color: white;
+}
+
+h2 ~ p{
+    color: rgb(247, 118, 118);
+}
+a {
+    display: inline-table;
+    margin-top: 15px;
+    color: hotpink;
+    font-weight: bold;
+}
+
+a:hover {
+    color: deeppink;
+}
